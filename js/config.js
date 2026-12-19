@@ -5,5 +5,5 @@ window.SITE = {
     "https://github.com/oros-blgh/steamrip-launcher/releases/download/Installer/SteamRIPGameHub-Installer.exe",
   // Link in the footer.
   repoUrl: "https://github.com/oros-blgh/steamrip-launcher/releases",
-  version: "9.0.16",
+  version: "9.0.21",
 };
